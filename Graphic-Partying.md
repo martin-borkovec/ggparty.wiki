@@ -3,11 +3,6 @@ ggparty: Graphic Partying
 Martin Borkovec
 2019-06-27
 
-<style>
-body {
-text-align: justify}
-</style>
-
 **ggparty** aims to extend **ggplot2** functionality to the **partykit**
 package. It provides the necessary tools to create clearly structured
 and highly customizable visualizations for tree-objects of the class
