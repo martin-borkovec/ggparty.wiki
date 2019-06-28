@@ -42,7 +42,7 @@ bh_plot <- ggparty(bh_tree, terminal_space = 0.5) +
 bh_plot
 ```
 
-![](5-layout_files/figure-gfm/unnamed-chunk-3-1.png)<!-- -->
+![](6-layout_files/figure-gfm/unnamed-chunk-3-1.png)<!-- -->
 
 `ggparty()` positions all the nodes within the unit square. For vertical
 trees the root is always at `(0.5, 1)`, for horizontal ones it is at
@@ -72,7 +72,7 @@ structure.
 bh_plot + theme_bw()
 ```
 
-![](5-layout_files/figure-gfm/unnamed-chunk-4-1.png)<!-- -->
+![](6-layout_files/figure-gfm/unnamed-chunk-4-1.png)<!-- -->
 
 We can use this information to manually set the positions of nodes. To
 do this we must pass a `'data.frame'` containing the columns `id`, `x`
@@ -100,7 +100,7 @@ ggparty(bh_tree, terminal_space = 0.5,
   theme_bw()
 ```
 
-![](5-layout_files/figure-gfm/unnamed-chunk-5-1.png)<!-- -->
+![](6-layout_files/figure-gfm/unnamed-chunk-5-1.png)<!-- -->
 
 ## Axes, Legends and Limits
 

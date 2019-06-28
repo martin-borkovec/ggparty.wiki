@@ -22,7 +22,7 @@ py <- party(pn, WeatherPlay)
 autoplot(py)
 ```
 
-![](6-autoplot-methods_files/figure-gfm/unnamed-chunk-2-1.png)<!-- -->
+![](7-autoplot-methods_files/figure-gfm/unnamed-chunk-2-1.png)<!-- -->
 
 ``` r
 n1 <- partynode(id = 1L, split = sp_o, kids = lapply(2L:4L, partynode))
@@ -39,7 +39,7 @@ t2 <- as.constparty(t2)
 autoplot(t2)
 ```
 
-![](6-autoplot-methods_files/figure-gfm/unnamed-chunk-3-1.png)<!-- -->
+![](7-autoplot-methods_files/figure-gfm/unnamed-chunk-3-1.png)<!-- -->
 
 ``` r
 ## Boston housing data
@@ -56,13 +56,13 @@ bh_tree <- lmtree(medv ~ log(lstat) + I(rm^2) | zn +
 autoplot(bh_tree, plot_var = "log(lstat)", show_fit = FALSE)
 ```
 
-![](6-autoplot-methods_files/figure-gfm/unnamed-chunk-4-1.png)<!-- -->
+![](7-autoplot-methods_files/figure-gfm/unnamed-chunk-4-1.png)<!-- -->
 
 ``` r
 autoplot(bh_tree, plot_var = "I(rm^2)", show_fit = TRUE)
 ```
 
-![](6-autoplot-methods_files/figure-gfm/unnamed-chunk-4-2.png)<!-- -->
+![](7-autoplot-methods_files/figure-gfm/unnamed-chunk-4-2.png)<!-- -->
 
 ``` r
 data("GBSG2", package = "TH.data")
@@ -94,4 +94,4 @@ tr_tree <- lmtree(eval ~ beauty | minority + age + gender + division + native +
 autoplot(tr_tree)
 ```
 
-![](6-autoplot-methods_files/figure-gfm/unnamed-chunk-6-1.png)<!-- -->
+![](7-autoplot-methods_files/figure-gfm/unnamed-chunk-6-1.png)<!-- -->
