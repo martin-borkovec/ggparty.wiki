@@ -1,7 +1,3 @@
-Home
-================
-Martin Borkovec
-6/28/2019
 
 **ggparty** aims to extend **ggplot2** functionality to the **partykit**
 package. It provides the necessary tools to create clearly structured

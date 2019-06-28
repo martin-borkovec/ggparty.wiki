@@ -1,7 +1,3 @@
-geom\_node\_plot
-================
-Martin Borkovec
-6/28/2019
 
 # Node Plots
 

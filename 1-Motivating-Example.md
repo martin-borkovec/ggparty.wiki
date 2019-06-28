@@ -1,17 +1,15 @@
-Motivating-Example
-================
-Martin Borkovec
-6/28/2019
 
-The following plot can be created fairly easily with **ggparty**. All it
-takes is an object of class `party`, some basic knowledge of **ggplot2**
-and comprehension of the topics covered in this vignette.
-
-![](1-Motivating-Example_files/figure-gfm/unnamed-chunk-2-1.png)<!-- -->
-
-This is the code used to create this plot.
+![](1-Motivating-Example_files/figure-gfm/unnamed-chunk-1-1.png)<!-- -->
 
 ``` r
+library(ggparty)
+
+data("TeachingRatings", package = "AER")
+tr <- subset(TeachingRatings, credits == "more")
+
+tr_tree <- lmtree(eval ~ beauty | minority + age + gender + division + native +
+                    tenure, data = tr, weights = students, caseweights = FALSE)
+
 # create dataframe with ids, densities and breaks
 # since we are going to supply the data.frame directly to a geom inside gglist,
 # we don't need to worry about the number of observations per id and only data for the ids
@@ -95,5 +93,3 @@ ggparty(tr_tree, terminal_space = 0.4,
   # remove all legends from top level since self explanatory
   theme(legend.position = "none")
 ```
-
-![](1-Motivating-Example_files/figure-gfm/unnamed-chunk-3-1.png)<!-- -->

@@ -1,7 +1,3 @@
-ggparty()
-================
-Martin Borkovec
-6/28/2019
 
 But first things first.  
 Let’s recreate a simple example already used in the [partykit

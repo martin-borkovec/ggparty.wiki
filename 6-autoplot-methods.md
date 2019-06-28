@@ -1,7 +1,3 @@
-6-autoplot methods
-================
-Martin Borkovec
-6/28/2019
 
 # Autoplot Methods
 

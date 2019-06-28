@@ -1,7 +1,3 @@
-4-geom\_node\_label
-================
-Martin Borkovec
-6/28/2019
 
 # Node Labels
 

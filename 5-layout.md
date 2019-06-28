@@ -1,7 +1,3 @@
-5-layout
-================
-Martin Borkovec
-6/28/2019
 
 # Layout
 
