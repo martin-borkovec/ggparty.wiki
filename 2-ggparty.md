@@ -140,7 +140,7 @@ ggparty(py) +
   geom_node_label(aes(label = info), ids = "terminal")
 ```
 
-![](ggparty___files/figure-gfm/Weatherplay-1.png)<!-- -->
+![](2-ggparty_files/figure-gfm/Weatherplay-1.png)<!-- -->
 
 ``` r
   # identical to geom_node_info()
@@ -166,7 +166,7 @@ ggparty(py) +
                      size = nodesize))
 ```
 
-![](ggparty___files/figure-gfm/unnamed-chunk-4-1.png)<!-- -->
+![](2-ggparty_files/figure-gfm/unnamed-chunk-4-1.png)<!-- -->
 
 We can create a horizontal tree simply by setting `horizontal` in
 `ggparty()` to `TRUE`.
@@ -179,4 +179,4 @@ ggparty(py, horizontal = TRUE) +
   geom_node_info()
 ```
 
-![](ggparty___files/figure-gfm/unnamed-chunk-5-1.png)<!-- -->
+![](2-ggparty_files/figure-gfm/unnamed-chunk-5-1.png)<!-- -->
